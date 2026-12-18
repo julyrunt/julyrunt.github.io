@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+_site/
+src/site/styles/_theme.*.css
+src/site/_includes/plugins/
+.obsidian/
+.env.*
+**/.DS_Store
