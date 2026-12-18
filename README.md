@@ -15,11 +15,11 @@ cd julyrunt.github.io
 
 1. Digital Garden 커뮤니티 플러그인(게시 브랜치 설정은 2.103.7에서 확인)을 설치합니다. GitHub 연동 설정에 사용자 `julyrunt`와 저장소 `julyrunt.github.io`를 입력합니다.
 2. 이 저장소로 범위를 제한한 세분화된 액세스 토큰을 발급하고 플러그인 설정에만 입력합니다. 플러그인이 안내하는 **Contents**와 **Pull requests**의 읽기·쓰기 권한을 사용합니다.
-3. 최신 `main`을 기반으로 GitHub에서 `garden-content` 브랜치를 만듭니다. 플러그인의 **Advanced → Publish branch**를 `garden-content`로 설정합니다. 다른 작업 브랜치를 쓰려면 그 브랜치를 먼저 만든 뒤 설정에 입력합니다.
+3. 플러그인의 **Advanced → Publish branch**에 `garden-content`가 설정돼 있다면 값을 지웁니다. 기본 브랜치인 `main`이 게시 대상으로 표시되는지 확인합니다.
 4. 공개할 노트에 `dg-publish: true`를 지정하고 Obsidian에서 게시 명령을 실행합니다. 홈을 Obsidian에서 관리한다면 Vault 루트의 `Home.md`에 `dg-home: true`도 지정하세요. 기존 홈 파일을 대신할 때는 경로를 일치시켜 홈이 하나만 생성되도록 합니다. 연결할 노트도 각각 공개 대상으로 지정합니다.
-5. GitHub에서 작업 브랜치의 변경을 확인하고 `main`을 대상으로 PR을 엽니다. GitHub Actions 빌드와 변경된 페이지를 확인한 뒤 검토를 거쳐 병합합니다. 병합한 브랜치를 계속 쓰려면 다음 게시 전에 최신 `main`을 반영합니다.
+5. 게시한 노트와 첨부 파일은 `main`에 바로 올라갑니다. GitHub Actions에서 테스트와 빌드가 통과해 배포가 끝나면 게시 사이트에서 변경한 페이지를 확인합니다.
 
-토큰은 Obsidian의 로컬 설정에 보관하세요. 이 저장소의 작업 브랜치도 공개되어 있으므로 개인 Vault 전체를 Git에 올리는 대신 플러그인에서 공개 노트만 보내세요. [Digital Garden 공식 문서](https://dg-docs.ole.dev/)
+이 저장소는 공개되어 있으므로 게시 명령을 실행하기 전에 노트와 첨부 파일의 내용을 확인하세요. 토큰은 Obsidian의 로컬 설정에 보관하세요. [Digital Garden 공식 문서](https://dg-docs.ole.dev/)
 
 ## 로컬 미리 보기
 
@@ -35,6 +35,8 @@ python3 -m http.server 3000 --bind 127.0.0.1 --directory dist
 
 ## 배포
 
-GitHub Pages 설정에서 게시 원본은 **GitHub Actions**입니다. [배포 워크플로](.github/workflows/pages.yml)는 PR에서 테스트와 Eleventy 빌드를 실행합니다. `main`에 병합되면 같은 검증을 실행하고 `dist/`를 GitHub Pages에 배포합니다. [Actions 실행 기록](https://github.com/julyrunt/julyrunt.github.io/actions)
+템플릿, 디자인, 사이트 표시 설정, 배포 설정을 변경할 때는 최신 `main`에서 작업 브랜치를 만들고 `main`을 대상으로 PR을 여세요. PR에서 변경 내용과 테스트·빌드 결과를 검토한 뒤 병합합니다.
+
+GitHub Pages 설정에서 게시 원본은 **GitHub Actions**입니다. [배포 워크플로](.github/workflows/pages.yml)는 PR에서 테스트와 Eleventy 빌드를 실행합니다. Obsidian에서 노트를 게시하거나 변경 PR을 병합해 `main`이 갱신되면, 같은 검증을 실행하고 성공한 빌드의 `dist/`를 GitHub Pages에 배포합니다. [Actions 실행 기록](https://github.com/julyrunt/julyrunt.github.io/actions)
 
 공통 작업 지침은 [AGENTS.md](AGENTS.md)를 참고하세요. 사이트 템플릿은 [Obsidian Digital Garden의 MIT 라이선스 소스](https://github.com/oleeskild/digitalgarden/tree/6f961b793e9c4713c4790b6f1199d9fa2a38583e)를 사용합니다.
