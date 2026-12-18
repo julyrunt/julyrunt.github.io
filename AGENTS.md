@@ -36,16 +36,18 @@ git diff --cached --check
 
 ## GitHub Pages 배포
 
-Pages의 게시 원본은 **GitHub Actions**다. PR에서는 테스트와 Eleventy 빌드를 실행한다. PR이 `main`에 병합되면 Pages 워크플로가 다시 빌드하고 `dist/`를 게시한다. 배포 후 Actions 실행 결과와 사이트의 변경 경로를 확인한다.
+Pages의 게시 원본은 **GitHub Actions**다. PR에서는 테스트와 Eleventy 빌드를 실행한다. Obsidian에서 노트를 게시하거나 PR을 병합해 `main`이 갱신되면, Pages 워크플로가 같은 검증을 실행하고 성공한 빌드의 `dist/`를 게시한다. 배포 후 Actions 실행 결과와 사이트의 변경 경로를 확인한다.
 
-공개 노트와 자산, 템플릿, 의존성 잠금 파일은 커밋한다. `dist/`, `node_modules/`, 로컬 Vault 설정과 토큰은 커밋하지 않는다. Obsidian 플러그인의 게시 대상은 미리 만들어 둔 작업 브랜치로 지정하고, PR에 들어갈 공개 노트와 첨부 파일을 검토한다.
+공개 노트와 자산, 템플릿, 의존성 잠금 파일은 커밋한다. `dist/`, `node_modules/`, 로컬 Vault 설정과 토큰은 커밋하지 않는다.
 
 - [GitHub Pages 설정](https://github.com/julyrunt/julyrunt.github.io/settings/pages)
 - [Actions 실행 기록](https://github.com/julyrunt/julyrunt.github.io/actions)
 - [게시 사이트](https://julyrunt.github.io/)
 
-## 작업 브랜치와 PR
+## 노트 게시와 작업 브랜치
 
-원격 `main`을 기준으로 작업 브랜치를 만들어 커밋하고 해당 브랜치를 푸시한다. PR의 대상 브랜치는 `main`으로 지정한다. `main`에 직접 푸시하지 않으며, 사용자가 명시적으로 요청할 때만 PR을 병합한다.
+Obsidian Digital Garden 플러그인으로 공개 노트와 해당 첨부 파일을 기본 브랜치인 `main`에 직접 게시한다. **Advanced → Publish branch**는 기본값을 사용한다. 게시 명령을 실행하기 전에 노트와 첨부 파일을 확인한다. 공개 저장소에서는 커밋이 올라가는 즉시 원본을 열람할 수 있다.
+
+템플릿, 디자인, 사이트 표시 설정, 의존성, 배포 설정 및 문서 변경은 원격 `main`에서 작업 브랜치를 만들어 PR로 검토한다. Obsidian의 사이트 표시 설정을 바꿀 때도 PR 절차를 적용한다. 저장소에서 직접 편집한 변경은 작업 브랜치에 푸시하고 PR의 대상을 `main`으로 지정한다. 사용자가 명시적으로 요청할 때만 PR을 병합한다.
 
 PR 본문에 변경 요약, 검증한 기준 커밋, 실제 실행한 명령과 결과, 확인한 페이지·링크, 실패하거나 실행하지 못한 검증과 그 사유를 남긴다.
