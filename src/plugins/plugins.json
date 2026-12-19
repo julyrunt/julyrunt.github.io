@@ -11,7 +11,15 @@
         "src/plugins/giscus-comments/README.md",
         "src/plugins/giscus-comments/garden-plugin.json",
         "src/plugins/giscus-comments/templates/comments.njk"
-      ]
+      ],
+      "settings": {
+        "repo": "julyrunt/julyrunt.github.io",
+        "repoId": "R_kgDOSD3Zmw",
+        "category": "Announcements",
+        "categoryId": "DIC_kwDOSD3Zm84DN3KV",
+        "theme": "preferred_color_scheme",
+        "showByDefault": true
+      }
     }
   }
 }
