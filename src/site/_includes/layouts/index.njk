@@ -19,6 +19,7 @@
     {% include "components/pluginRegion.njk" %}
     <main class="content cm-s-obsidian print {{contentClasses}}">
       <header>
+      <img class="home-logo" src="/img/julyrunt-logo.svg" alt="" width="96" height="96">
       {% if settings.dgShowInlineTitle === true %}
         <h1>{% if title %}{{ title }}{% else %}{{ page.fileSlug }}{% endif %}</h1>
       {% endif %}
