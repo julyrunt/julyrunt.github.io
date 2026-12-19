@@ -64,7 +64,7 @@ function formatNoteLinkValue(value) {
 		link.target.split("/").pop();
 
 	if (!resolved) {
-		return `<a href="/404.html" class="internal-link is-unresolved">${escapeHtml(label)}</a>`;
+		return `<a href="/404" class="internal-link is-unresolved">${escapeHtml(label)}</a>`;
 	}
 
 	let href = resolved.url;
@@ -280,12 +280,12 @@ function formatCellValue(value, column, row) {
 				}
 				// Unresolved link — render as dead link
 				const slug = item.replace(/^\/|\/$/g, "").split("/").pop() || item;
-				return `<a href="/404.html" class="internal-link is-unresolved">${escapeHtml(decodeURIComponent(slug))}</a>`;
+				return `<a href="/404" class="internal-link is-unresolved">${escapeHtml(decodeURIComponent(slug))}</a>`;
 			}
 			if (typeof item === "string" && !item.startsWith("/") && item.includes("/")) {
 				// Non-URL path with slashes (e.g. raw wikilink stem like "04 - PERMANENT/Note Name") — dead link
 				const slug = item.split("/").pop().replace(/\.md$/, "") || item;
-				return `<a href="/404.html" class="internal-link is-unresolved">${escapeHtml(slug)}</a>`;
+				return `<a href="/404" class="internal-link is-unresolved">${escapeHtml(slug)}</a>`;
 			}
 			return escapeHtml(String(item));
 		}).join(", ");

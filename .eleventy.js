@@ -214,7 +214,7 @@ function computeAnchorAttributes(filePath, linkTitle) {
     return {
       attributes: {
         "class": "internal-link is-unresolved",
-        "href": "/404.html",
+        "href": "/404",
         "target": "",
       },
       innerHTML: title,

@@ -3825,12 +3825,12 @@ body.is-phone .feedback-banner-container {
 }
 /*
 
-OS-dependent rules to make space for traffic lights buttons,
+OS-dependent rules to make space for traffic lights buttons, 
 window buttons and sidebar toggles.
 
 ---
 
-Scenarios to account for:
+Scenarios to account for: 
 
 Window frame styles
 - Hidden
@@ -6660,7 +6660,7 @@ button.mod-destructive {
   }
 }
 /* Document search and replace */
-/*
+/* 
 Moves search to the top
 #todo move this into DOM */
 .markdown-reading-view.is-searching,
@@ -19382,3 +19382,5 @@ input.mobile-vault-chooser-field-input {
   font-size: var(--font-ui-smaller);
   line-height: var(--line-height-normal);
 }
+
+

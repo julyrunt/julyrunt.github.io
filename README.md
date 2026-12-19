@@ -1,40 +1,244 @@
-# julyrunt.github.io
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/digital-garden-dark.svg">
+    <img src="img/digital-garden.svg" alt="Digital Garden logo" width="128" height="128">
+  </picture>
+</p>
 
-Obsidian Digital Garden으로 작성한 공개 노트를 GitHub Pages에서 보여주는 사이트입니다. [게시 사이트](https://julyrunt.github.io/)
+# Digital Obsidian Garden
+This is the template to be used together with the [Digital Garden Obsidian Plugin](https://github.com/oleeskild/Obsidian-Digital-Garden).
+See the README in the plugin repo for information on how to set it up.
 
-## 소스 내려받기
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/oleeskild/digitalgarden)
 
-```sh
-git clone https://github.com/julyrunt/julyrunt.github.io.git
-cd julyrunt.github.io
+---
+## Docs
+Docs are available at [docs.forestry.md](https://docs.forestry.md/)
+
+---
+## Plugins
+
+The garden is extensible through plugins: directories under `src/plugins/`
+that add markup to layout slots, site-wide styles and scripts, and
+build-time Eleventy/markdown-it hooks. Core features like search
+(`dg-search`), link previews (`dg-link-preview`), timestamps
+(`dg-timestamps`), and math (`dg-math`) are themselves plugins built on
+this API — `dg-link-preview` is the smallest one to read first.
+
+- Docs (installing plugins, writing your own): [docs.forestry.md](https://docs.forestry.md/)
+- Reference code: the first-party plugins under [`src/plugins/`](src/plugins/)
+- Building plugins with an AI agent: this repo ships a
+  [`garden-plugin-author` skill](skills/garden-plugin-author/SKILL.md) in
+  the open [Agent Skills](https://skills.sh) format, teaching agents how
+  to create, test, and publish garden plugins. Install it into any
+  harness (Claude Code, Cursor, Codex, …) with:
+
+  ```sh
+  npx skills add oleeskild/digitalgarden
+  ```
+
+To try a third-party plugin manually, drop its directory into
+`src/plugins/` — a valid `garden-plugin.json` is all it takes. Disable any
+plugin via `src/plugins/plugins.json` (`{"plugins": {"dg-search": {"enabled": false}}}`).
+Only install plugins from authors you trust: plugin code runs in your site
+build and in your visitors' browsers.
+
+---
+## CSS Variables
+
+The digital garden is fully customizable through CSS variables. Override these in `src/site/styles/custom-style.scss` to customize your garden's appearance.
+
+### How to Customize
+
+Add your overrides to `custom-style.scss`:
+
+```scss
+body {
+    --dg-content-max-width: 800px;
+    --dg-content-font-size: 16px;
+    --dg-sidebar-max-width: 400px;
+}
 ```
 
-홈은 [Home.md](src/site/notes/Home.md), 다른 공개 노트는 [src/site/notes/](src/site/notes/)에 있습니다. Obsidian 플러그인은 노트와 첨부 이미지를 각각 `src/site/notes/`와 `src/site/img/user/`에 넣습니다. 사이트 템플릿은 `src/site/_includes/`, 스타일은 `src/site/styles/`에 있습니다.
+### Responsive Layout Notes
 
-## Obsidian에서 공개 노트 보내기
+- Content will never overlap the filetree, regardless of `--dg-content-max-width` value
+- The right sidebar (TOC/graph/backlinks) automatically hides when there isn't enough viewport space
+- To make the sidebar appear at smaller viewports, reduce `--dg-sidebar-max-width`
 
-1. Digital Garden 커뮤니티 플러그인(게시 브랜치 설정은 2.103.7에서 확인)을 설치합니다. GitHub 연동 설정에 사용자 `julyrunt`와 저장소 `julyrunt.github.io`를 입력합니다.
-2. 이 저장소로 범위를 제한한 세분화된 액세스 토큰을 발급하고 플러그인 설정에만 입력합니다. 플러그인이 안내하는 **Contents**와 **Pull requests**의 읽기·쓰기 권한을 사용합니다.
-3. 최신 `main`을 기반으로 GitHub에서 `garden-content` 브랜치를 만듭니다. 플러그인의 **Advanced → Publish branch**를 `garden-content`로 설정합니다. 다른 작업 브랜치를 쓰려면 그 브랜치를 먼저 만든 뒤 설정에 입력합니다.
-4. 공개할 노트에 `dg-publish: true`를 지정하고 Obsidian에서 게시 명령을 실행합니다. 홈을 Obsidian에서 관리한다면 Vault 루트의 `Home.md`에 `dg-home: true`도 지정하세요. 기존 홈 파일을 대신할 때는 경로를 일치시켜 홈이 하나만 생성되도록 합니다. 연결할 노트도 각각 공개 대상으로 지정합니다.
-5. GitHub에서 작업 브랜치의 변경을 확인하고 `main`을 대상으로 PR을 엽니다. GitHub Actions 빌드와 변경된 페이지를 확인한 뒤 검토를 거쳐 병합합니다. 병합한 브랜치를 계속 쓰려면 다음 게시 전에 최신 `main`을 반영합니다.
+### Available Variables
 
-토큰은 Obsidian의 로컬 설정에 보관하세요. 이 저장소의 작업 브랜치도 공개되어 있으므로 개인 Vault 전체를 Git에 올리는 대신 플러그인에서 공개 노트만 보내세요. [Digital Garden 공식 문서](https://dg-docs.ole.dev/)
+#### Color Variables
+You can override the base Obsidian theme color variables directly:
 
-## 로컬 미리 보기
+| Variable | Description |
+|----------|-------------|
+| `--text-normal` | Normal text color |
+| `--text-muted` | Muted/secondary text |
+| `--text-faint` | Faint text |
+| `--text-accent` | Accent color |
+| `--text-accent-hover` | Accent hover color |
+| `--link-color` | Link color |
+| `--link-color-hover` | Link color hover |
+| `--link-unresolved-color` | Link color unresolved |
+| `--link-unresolved-opacity` | Link color unresolved opacity |
+| `--background-primary` | Primary background |
+| `--background-primary-alt` | Alt primary background |
+| `--background-secondary` | Secondary background |
+| `--background-secondary-alt` | Alt secondary background |
+| `--interactive-normal` | Interactive element color |
+| `--interactive-hover` | Interactive hover color |
+| `--interactive-accent` | Interactive accent |
+| `--interactive-accent-hover` | Interactive accent hover |
 
-[.nvmrc](.nvmrc)에 지정된 Node.js 22로 저장소 루트에서 실행하세요.
+#### Layout Variables
 
-```sh
-npm ci
-npm run build
-python3 -m http.server 3000 --bind 127.0.0.1 --directory dist
-```
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-content-max-width` | `700px` | Maximum width of content area |
+| `--dg-content-margin-top` | `90px` | Top margin for content |
+| `--dg-content-margin-top-mobile` | `75px` | Top margin on mobile |
+| `--dg-content-font-size` | `18px` | Base font size for content |
+| `--dg-content-line-height` | `1.5` | Line height for content |
 
-브라우저에서 [로컬 홈](http://127.0.0.1:3000/)과 [정원 안내](http://127.0.0.1:3000/notes/about/)를 열어 보세요. 파일을 바꾸면 `npm run build`를 다시 실행합니다.
+#### Sidebar (Right) Variables
 
-## 배포
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-sidebar-top` | `75px` | Sidebar top offset |
+| `--dg-sidebar-gap` | `80px` | Gap between content and sidebar |
+| `--dg-sidebar-min-width` | `25px` | Minimum sidebar width |
+| `--dg-sidebar-max-width` | `350px` | Maximum sidebar width |
+| `--dg-sidebar-container-padding` | `20px` | Sidebar container padding |
+| `--dg-sidebar-container-height` | `87%` | Sidebar container height |
 
-GitHub Pages 설정에서 게시 원본은 **GitHub Actions**입니다. [배포 워크플로](.github/workflows/pages.yml)는 PR에서 테스트와 Eleventy 빌드를 실행합니다. `main`에 병합되면 같은 검증을 실행하고 `dist/`를 GitHub Pages에 배포합니다. [Actions 실행 기록](https://github.com/julyrunt/julyrunt.github.io/actions)
+#### Graph Variables
 
-공통 작업 지침은 [AGENTS.md](AGENTS.md)를 참고하세요. 사이트 템플릿은 [Obsidian Digital Garden의 MIT 라이선스 소스](https://github.com/oleeskild/digitalgarden/tree/6f961b793e9c4713c4790b6f1199d9fa2a38583e)를 사용합니다.
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-graph-width` | `250px` | Local graph width |
+| `--dg-graph-height` | `250px` | Local graph height |
+| `--dg-graph-border-radius` | `10px` | Graph border radius |
+| `--dg-graph-margin-bottom` | `20px` | Graph bottom margin |
+| `--dg-graph-fullscreen-width` | `90vw` | Expanded/global graph width |
+| `--dg-graph-fullscreen-height` | `85vh` | Expanded/global graph height |
+| `--dg-graph-node-color` | `var(--text-accent)` | Active/current node color |
+| `--dg-graph-node-color-muted` | `var(--text-faint)` | Neighbor node color |
+| `--dg-graph-label-color` | `var(--text-normal)` | Node label text color |
+| `--dg-graph-bg` | `var(--background-primary)` | Graph background color |
+| `--dg-graph-border-color` | `var(--background-secondary)` | Graph border color |
+
+#### Filetree (Left Sidebar) Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-filetree-width` | `250px` | Filetree sidebar width |
+| `--dg-filetree-min-width` | `250px` | Minimum filetree width |
+| `--dg-filetree-padding` | `10px 20px` | Filetree padding |
+| `--dg-filetree-gap` | `80px` | Gap from content |
+| `--dg-filetree-title-size` | `32px` | Filetree title font size |
+
+#### TOC (Table of Contents) Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-toc-padding` | `5px` | TOC container padding |
+| `--dg-toc-font-size` | `0.9rem` | TOC font size |
+| `--dg-toc-max-height` | `220px` | TOC max height |
+| `--dg-toc-title-size` | `1.2rem` | TOC title font size |
+| `--dg-toc-item-padding` | `2px 0 2px 8px` | TOC item padding |
+| `--dg-toc-indent` | `1em` | TOC nested list indent |
+
+#### Backlinks Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-backlinks-margin-top` | `10px` | Backlinks section top margin |
+| `--dg-backlinks-max-height` | `250px` | Backlinks list max height |
+| `--dg-backlinks-title-size` | `0.9rem` | Backlinks title font size |
+| `--dg-backlinks-card-size` | `0.85rem` | Backlink card font size |
+| `--dg-backlinks-card-padding` | `6px 0` | Backlink card padding |
+| `--dg-backlinks-icon-size` | `14px` | Backlink icon size |
+
+#### Search Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-search-box-width` | `900px` | Search box width |
+| `--dg-search-box-max-width` | `80%` | Search box max width |
+| `--dg-search-box-radius` | `15px` | Search box border radius |
+| `--dg-search-box-padding` | `10px` | Search box padding |
+| `--dg-search-input-size` | `2rem` | Search input font size |
+| `--dg-search-input-padding` | `10px` | Search input padding |
+| `--dg-search-input-radius` | `5px` | Search input border radius |
+| `--dg-search-results-max-height` | `50vh` | Search results max height |
+| `--dg-search-result-size` | `1.2rem` | Search result font size |
+| `--dg-search-result-radius` | `10px` | Search result border radius |
+| `--dg-search-link-size` | `1.4rem` | Search link font size |
+
+#### Search Button Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-search-btn-radius` | `8px` | Search button border radius |
+| `--dg-search-btn-height` | `32px` | Search button height |
+| `--dg-search-btn-padding` | `0 10px` | Search button padding |
+| `--dg-search-btn-gap` | `8px` | Search button icon/text gap |
+| `--dg-search-btn-font-size` | `0.85rem` | Search button font size |
+| `--dg-search-btn-icon-size` | `14px` | Search button icon size |
+
+#### Navbar Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-navbar-title-size-mobile` | `18px` | Navbar title size on mobile |
+| `--dg-navbar-search-margin` | `20px` | Navbar search button margin |
+| `--dg-navbar-search-min-width` | `36px` | Navbar search min width |
+| `--dg-logo-height` | `40px` | Site logo height on desktop |
+| `--dg-logo-height-mobile` | `32px` | Site logo height on mobile |
+| `--dg-logo-margin` | `10px 15px` | Site logo margin |
+| `--dg-filetree-logo-height` | `70px` | Site logo height in filetree sidebar |
+
+#### Note Link / Filetree Item Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-notelink-padding` | `4px 8px 4px 12px` | Note link padding |
+| `--dg-notelink-size` | `0.85rem` | Note link font size |
+| `--dg-notelink-border-width` | `2px` | Note link left border width |
+| `--dg-notelink-hover-bg` | `rgba(255, 255, 255, 0.05)` | Note link hover background |
+| `--dg-folder-margin` | `4px 0 4px 2px` | Folder name margin |
+| `--dg-folder-icon-size` | `14px` | Folder icon size |
+| `--dg-inner-folder-padding` | `3px 0 3px 0` | Inner folder padding |
+| `--dg-inner-folder-margin` | `12px` | Inner folder left margin |
+| `--dg-filelist-margin` | `8px` | File list left margin |
+
+#### Graph Controls Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-graph-ctrl-padding` | `6px 10px` | Graph controls padding |
+| `--dg-graph-ctrl-radius` | `6px` | Graph controls border radius |
+| `--dg-graph-ctrl-margin` | `10px` | Graph controls margin |
+| `--dg-graph-ctrl-size` | `0.7rem` | Graph controls font size |
+| `--dg-graph-ctrl-icon-size` | `14px` | Graph control icon size |
+| `--dg-graph-ctrl-gap` | `10px` | Graph controls gap |
+
+#### Timestamps Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-timestamps-size` | `0.8em` | Timestamps font size |
+| `--dg-timestamps-gap` | `10px` | Timestamps gap |
+| `--dg-timestamps-margin-top` | `20px` | Timestamps top margin |
+
+#### Misc Component Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `--dg-overlay-bg` | `rgba(0, 0, 0, 0.5)` | Overlay background color |
+| `--dg-mermaid-radius` | `25px` | Mermaid diagram border radius |
+| `--dg-mermaid-padding` | `10px` | Mermaid diagram padding |
+| `--dg-transclusion-padding` | `8px` | Transclusion container padding |
+| `--dg-external-link-icon-size` | `13px` | External link icon size |
+| `--dg-external-link-padding` | `16px` | External link right padding |
