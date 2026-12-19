@@ -1,20 +1,4 @@
 {
   "version": 1,
-  "plugins": {
-    "scrollbars": {
-      "repo": "err510/garden-plugin-scrollbars",
-      "installedVersion": "2.1.0",
-      "installedRef": "v2.1.0",
-      "installedAt": "2026-12-19T15:10:28.277Z",
-      "enabled": true,
-      "files": [
-        "src/plugins/scrollbars/LICENSE",
-        "src/plugins/scrollbars/README.md",
-        "src/plugins/scrollbars/garden-plugin.json",
-        "src/plugins/scrollbars/screenshot.gif",
-        "src/plugins/scrollbars/screenshot.png",
-        "src/plugins/scrollbars/templates/style.njk"
-      ]
-    }
-  }
+  "plugins": {}
 }
