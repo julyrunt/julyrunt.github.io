@@ -18,7 +18,7 @@
         "category": "Announcements",
         "categoryId": "DIC_kwDOSD3Zm84DN3KV",
         "theme": "noborder_dark",
-        "showByDefault": true
+        "showByDefault": false
       }
     }
   }
