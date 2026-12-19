@@ -1,0 +1,301 @@
+{% if settings.dgNoScrollbars !== true %}
+{% set mode = pluginSettings.visibility | default("hidden") %}
+<style>
+  /* Scrollbars v2.1.0
+     https://github.com/err510/garden-plugin-scrollbars
+     Default: no scrollbar drawn, no gutter reserved. Wheel, trackpad, touch
+     and keyboard scrolling keep working exactly as before.
+     Opt a single note out with "dgNoScrollbars: true" in frontmatter. */
+
+  :root {
+    --dg-scroll-size: 10px;
+    /* Barely a shade off the pane behind it: the theme's own border colour,
+       softened. On a light theme that reads as slightly darker; on a dark
+       theme it has to read as slightly lighter, or it would not be visible. */
+    --dg-scroll-thumb: rgba(128, 128, 128, 0.3);
+    --dg-scroll-thumb: color-mix(in srgb, var(--background-modifier-border, #ccc) 80%, transparent);
+    /* Hover steps one notch further, still without shouting. */
+    --dg-scroll-thumb-hover: color-mix(in srgb, var(--text-faint, #888) 55%, transparent);
+  }
+
+  /* ------------------------------------------------------------------
+     Right column: graph, table of contents and backlinks flow as one
+     list and scroll on the column's single bar, top to bottom.
+
+     The panes inside never scroll on their own. That matters twice over:
+     a pane that cannot scroll but still counts as a scroll container will
+     swallow the wheel at its own edge, which is what made the TOC feel
+     dead under the pointer.
+     ------------------------------------------------------------------ */
+  .toc,
+  .toc-container,
+  .backlinks,
+  .backlink-list {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  @media (min-width: 1401px) {
+    .sidebar {
+      height: auto !important;
+      max-height: calc(100vh - var(--dg-sidebar-top, 75px) - 20px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+
+    .sidebar-container {
+      height: auto !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+  }
+
+  {% if mode === "hidden" %}
+
+  /* File tree. Covers current markup (.filetree-wrapper > .filetree-sidebar >
+     .folder) and older gardens that still ship a .filetree container, so no
+     inner scroller is left behind. */
+  .filetree-wrapper,
+  .filetree-wrapper *,
+  .filetree,
+  .filetree * {
+    scrollbar-width: none !important;
+  }
+
+  .filetree-wrapper::-webkit-scrollbar,
+  .filetree-wrapper *::-webkit-scrollbar,
+  .filetree::-webkit-scrollbar,
+  .filetree *::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+
+  /* Everything else that scrolls. No overscroll-behavior here: it is kept for
+     the column and the file tree only, so no pane can swallow the wheel. */
+  .sidebar,
+  .sidebar-container,
+  .toc,
+  .toc-container,
+  .backlinks,
+  .backlink-list,
+  .search-container,
+  .search-results-panel,
+  .search-preview-panel,
+  pre,
+  .table-wrapper,
+  .canvas-node-content {
+    scrollbar-width: none;
+  }
+
+  .sidebar::-webkit-scrollbar,
+  .sidebar-container::-webkit-scrollbar,
+  .toc::-webkit-scrollbar,
+  .toc-container::-webkit-scrollbar,
+  .backlinks::-webkit-scrollbar,
+  .backlink-list::-webkit-scrollbar,
+  .search-container::-webkit-scrollbar,
+  .search-results-panel::-webkit-scrollbar,
+  .search-preview-panel::-webkit-scrollbar,
+  pre::-webkit-scrollbar,
+  .table-wrapper::-webkit-scrollbar,
+  .canvas-node-content::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  {% else %}
+
+  /* Standard properties: Firefox, Chrome 121+, Safari 18.2+ */
+  .filetree-wrapper *,
+  .filetree *,
+  .sidebar,
+  .sidebar-container,
+  .toc,
+  .toc-container,
+  .backlinks,
+  .backlink-list,
+  .search-container,
+  .search-results-panel,
+  .search-preview-panel,
+  pre,
+  .table-wrapper,
+  .canvas-node-content {
+    scrollbar-width: thin;
+    scrollbar-color: var(--dg-scroll-thumb) transparent;
+  }
+
+  {% if mode === "hover" %}
+  /* Invisible at rest, themed on hover. Classic scrollbar platforms reserve
+     a thin strip for it; touch devices have no hover and keep it visible. */
+  @media (hover: hover) {
+    .filetree-wrapper *,
+    .filetree *,
+    .sidebar,
+    .sidebar-container,
+    .toc,
+    .toc-container,
+    .backlinks,
+    .backlink-list,
+    .search-container,
+    .search-results-panel,
+    .search-preview-panel,
+    pre,
+    .table-wrapper,
+    .canvas-node-content {
+      scrollbar-color: transparent transparent;
+    }
+
+    .filetree-wrapper *:hover,
+    .filetree *:hover,
+    .sidebar:hover,
+    .sidebar-container:hover,
+    .toc:hover,
+    .toc-container:hover,
+    .backlinks:hover,
+    .backlink-list:hover,
+    .search-container:hover,
+    .search-results-panel:hover,
+    .search-preview-panel:hover,
+    pre:hover,
+    .table-wrapper:hover,
+    .canvas-node-content:hover {
+      scrollbar-color: var(--dg-scroll-thumb-hover) transparent;
+    }
+  }
+  {% else %}
+  .filetree-wrapper *:hover,
+  .filetree *:hover,
+  .sidebar:hover,
+  .sidebar-container:hover,
+  .toc:hover,
+  .toc-container:hover,
+  .backlinks:hover,
+  .backlink-list:hover,
+  .search-container:hover,
+  .search-results-panel:hover,
+  .search-preview-panel:hover,
+  pre:hover,
+  .table-wrapper:hover,
+  .canvas-node-content:hover {
+    scrollbar-color: var(--dg-scroll-thumb-hover) transparent;
+  }
+  {% endif %}
+
+  /* WebKit fallback for browsers without scrollbar-color. Rounded, inset thumb. */
+  @supports not (scrollbar-color: red red) {
+    .filetree-wrapper *::-webkit-scrollbar,
+    .filetree *::-webkit-scrollbar,
+    .sidebar::-webkit-scrollbar,
+    .sidebar-container::-webkit-scrollbar,
+    .toc::-webkit-scrollbar,
+    .toc-container::-webkit-scrollbar,
+    .backlinks::-webkit-scrollbar,
+    .backlink-list::-webkit-scrollbar,
+    .search-container::-webkit-scrollbar,
+    .search-results-panel::-webkit-scrollbar,
+    .search-preview-panel::-webkit-scrollbar,
+    pre::-webkit-scrollbar,
+    .table-wrapper::-webkit-scrollbar,
+    .canvas-node-content::-webkit-scrollbar {
+      width: var(--dg-scroll-size);
+      height: var(--dg-scroll-size);
+    }
+
+    .filetree-wrapper *::-webkit-scrollbar-track,
+    .filetree *::-webkit-scrollbar-track,
+    .sidebar::-webkit-scrollbar-track,
+    .sidebar-container::-webkit-scrollbar-track,
+    .toc::-webkit-scrollbar-track,
+    .toc-container::-webkit-scrollbar-track,
+    .backlinks::-webkit-scrollbar-track,
+    .backlink-list::-webkit-scrollbar-track,
+    .search-container::-webkit-scrollbar-track,
+    .search-results-panel::-webkit-scrollbar-track,
+    .search-preview-panel::-webkit-scrollbar-track,
+    pre::-webkit-scrollbar-track,
+    .table-wrapper::-webkit-scrollbar-track,
+    .canvas-node-content::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .filetree-wrapper *::-webkit-scrollbar-thumb,
+    .filetree *::-webkit-scrollbar-thumb,
+    .sidebar::-webkit-scrollbar-thumb,
+    .sidebar-container::-webkit-scrollbar-thumb,
+    .toc::-webkit-scrollbar-thumb,
+    .toc-container::-webkit-scrollbar-thumb,
+    .backlinks::-webkit-scrollbar-thumb,
+    .backlink-list::-webkit-scrollbar-thumb,
+    .search-container::-webkit-scrollbar-thumb,
+    .search-results-panel::-webkit-scrollbar-thumb,
+    .search-preview-panel::-webkit-scrollbar-thumb,
+    pre::-webkit-scrollbar-thumb,
+    .table-wrapper::-webkit-scrollbar-thumb,
+    .canvas-node-content::-webkit-scrollbar-thumb {
+      background-color: var(--dg-scroll-thumb);
+      border: 2px solid transparent;
+      border-radius: 999px;
+      background-clip: content-box;
+    }
+
+    .filetree-wrapper *::-webkit-scrollbar-thumb:hover,
+    .filetree *::-webkit-scrollbar-thumb:hover,
+    .sidebar::-webkit-scrollbar-thumb:hover,
+    .sidebar-container::-webkit-scrollbar-thumb:hover,
+    .toc::-webkit-scrollbar-thumb:hover,
+    .toc-container::-webkit-scrollbar-thumb:hover,
+    .backlinks::-webkit-scrollbar-thumb:hover,
+    .backlink-list::-webkit-scrollbar-thumb:hover,
+    .search-container::-webkit-scrollbar-thumb:hover,
+    .search-results-panel::-webkit-scrollbar-thumb:hover,
+    .search-preview-panel::-webkit-scrollbar-thumb:hover,
+    pre::-webkit-scrollbar-thumb:hover,
+    .table-wrapper::-webkit-scrollbar-thumb:hover,
+    .canvas-node-content::-webkit-scrollbar-thumb:hover {
+      background-color: var(--dg-scroll-thumb-hover);
+    }
+
+    {% if mode === "hover" %}
+    @media (hover: hover) {
+      .filetree-wrapper *::-webkit-scrollbar-thumb,
+      .filetree *::-webkit-scrollbar-thumb,
+      .sidebar::-webkit-scrollbar-thumb,
+      .sidebar-container::-webkit-scrollbar-thumb,
+      .toc::-webkit-scrollbar-thumb,
+      .toc-container::-webkit-scrollbar-thumb,
+      .backlinks::-webkit-scrollbar-thumb,
+      .backlink-list::-webkit-scrollbar-thumb,
+      .search-container::-webkit-scrollbar-thumb,
+      .search-results-panel::-webkit-scrollbar-thumb,
+      .search-preview-panel::-webkit-scrollbar-thumb,
+      pre::-webkit-scrollbar-thumb,
+      .table-wrapper::-webkit-scrollbar-thumb,
+      .canvas-node-content::-webkit-scrollbar-thumb {
+        background-color: transparent;
+      }
+
+      .filetree-wrapper *:hover::-webkit-scrollbar-thumb,
+      .filetree *:hover::-webkit-scrollbar-thumb,
+      .sidebar:hover::-webkit-scrollbar-thumb,
+      .sidebar-container:hover::-webkit-scrollbar-thumb,
+      .toc:hover::-webkit-scrollbar-thumb,
+      .toc-container:hover::-webkit-scrollbar-thumb,
+      .backlinks:hover::-webkit-scrollbar-thumb,
+      .backlink-list:hover::-webkit-scrollbar-thumb,
+      .search-container:hover::-webkit-scrollbar-thumb,
+      .search-results-panel:hover::-webkit-scrollbar-thumb,
+      .search-preview-panel:hover::-webkit-scrollbar-thumb,
+      pre:hover::-webkit-scrollbar-thumb,
+      .table-wrapper:hover::-webkit-scrollbar-thumb,
+      .canvas-node-content:hover::-webkit-scrollbar-thumb {
+        background-color: var(--dg-scroll-thumb-hover);
+      }
+    }
+    {% endif %}
+  }
+  {% endif %}
+</style>
+{% endif %}

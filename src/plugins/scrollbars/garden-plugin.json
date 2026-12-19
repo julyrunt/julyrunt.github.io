@@ -1,0 +1,21 @@
+{
+  "id": "scrollbars",
+  "name": "Scrollbars",
+  "version": "2.1.0",
+  "description": "Sets the garden's scrollbar state: hidden, shown on hover, or always visible. The right column scrolls on a single bar.",
+  "author": "err510",
+  "slots": {
+    "common.head": "templates/style.njk"
+  },
+  "settings": [
+    {
+      "key": "visibility",
+      "name": "When to show scrollbars",
+      "description": "hidden draws no scrollbar (default). hover shows one while the pointer is inside the pane. always keeps it visible.",
+      "type": "select",
+      "options": ["hidden", "hover", "always"],
+      "default": "hidden"
+    }
+  ],
+  "noteSettings": ["dgNoScrollbars"]
+}
