@@ -1,5 +1,5 @@
 ---
-title: Julyrunt
+title: "Julyrunt's Handbook"
 dg-publish: true
 dg-home: true
 tags:
