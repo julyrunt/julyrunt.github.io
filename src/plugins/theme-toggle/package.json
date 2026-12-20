@@ -1,0 +1,32 @@
+{
+  "name": "garden-plugin-theme-toggle",
+  "version": "1.6.4",
+  "description": "Visitor theme and reading preferences, build-time Easy TikZ graph publishing, lazy YouTube video callouts, and math callout/equation formatting for Digital Garden.",
+  "author": "koltensaccount",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/check.cjs",
+    "install:garden": "node scripts/install.cjs",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@resvg/resvg-wasm": "2.6.2",
+    "esbuild": "0.25.11",
+    "linkedom": "0.18.12",
+    "markdown-it": "14.1.0",
+    "markdown-it-mathjax3": "4.3.2",
+    "mathjax-full": "3.2.2",
+    "playwright": "^1.64.1",
+    "playwright-core": "1.63.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/koltensaccount/garden-plugin-theme-toggle.git"
+  },
+  "homepage": "https://github.com/koltensaccount/garden-plugin-theme-toggle#readme"
+}
