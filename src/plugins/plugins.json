@@ -131,7 +131,16 @@
         "src/plugins/reading-progress/tests/browser.test.cjs",
         "src/plugins/reading-progress/tests/progress.test.cjs",
         "src/plugins/reading-progress/tests/upstream-smoke.cjs"
-      ]
+      ],
+      "settings": {
+        "height": 3,
+        "bottom": false,
+        "showTrack": true,
+        "hideOnShortNotes": true,
+        "showReadingTime": false,
+        "resumeReading": false,
+        "wordsPerMinute": 220
+      }
     },
     "share-qr": {
       "repo": "palol/garden-plugin-share-qr",
