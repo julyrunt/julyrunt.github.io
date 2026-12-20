@@ -108,6 +108,30 @@
         "src/plugins/theme-toggle/tests/tikz.test.cjs",
         "src/plugins/theme-toggle/tests/video.test.cjs"
       ]
+    },
+    "reading-progress": {
+      "repo": "koltensaccount/garden-plugin-reading-progress",
+      "installedVersion": "1.0.2",
+      "installedRef": "v1.0.2",
+      "installedAt": "2026-12-20T04:25:37.356Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/reading-progress/LICENSE",
+        "src/plugins/reading-progress/README.md",
+        "src/plugins/reading-progress/VALIDATION.md",
+        "src/plugins/reading-progress/assets/reading-progress.js",
+        "src/plugins/reading-progress/garden-plugin.json",
+        "src/plugins/reading-progress/package-lock.json",
+        "src/plugins/reading-progress/package.json",
+        "src/plugins/reading-progress/screenshot.png",
+        "src/plugins/reading-progress/scripts/check.cjs",
+        "src/plugins/reading-progress/scripts/install.cjs",
+        "src/plugins/reading-progress/styles/reading-progress.css",
+        "src/plugins/reading-progress/templates/config.njk",
+        "src/plugins/reading-progress/tests/browser.test.cjs",
+        "src/plugins/reading-progress/tests/progress.test.cjs",
+        "src/plugins/reading-progress/tests/upstream-smoke.cjs"
+      ]
     }
   }
 }
