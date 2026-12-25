@@ -10,4 +10,16 @@ body {
     //  h1 {
     //   color: black;
     //  }
+
+    .home-logo {
+      display: block;
+      inline-size: clamp(4rem, 12vw, 6rem);
+      block-size: auto;
+      margin-block-end: 1rem;
+      border-radius: 1rem;
+    }
+
+    .home-logo + h1 {
+      margin-block-start: 0;
+    }
 }

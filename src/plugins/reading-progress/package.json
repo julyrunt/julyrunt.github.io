@@ -1,0 +1,25 @@
+{
+  "name": "garden-plugin-reading-progress",
+  "version": "1.0.2",
+  "description": "A theme-aware reading progress bar with reading-time estimates and optional per-note resume prompts.",
+  "author": "koltensaccount",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/check.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "test:integration": "node tests/upstream-smoke.cjs",
+    "install:garden": "node scripts/install.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "playwright-core": "1.63.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/koltensaccount/garden-plugin-reading-progress.git"
+  },
+  "homepage": "https://github.com/koltensaccount/garden-plugin-reading-progress#readme"
+}

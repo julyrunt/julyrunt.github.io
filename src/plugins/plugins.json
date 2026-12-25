@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "plugins": {
+    "giscus-comments": {
+      "repo": "oleeskild/garden-plugin-giscus-comments",
+      "installedVersion": "1.0.0",
+      "installedRef": "v1.0.0",
+      "installedAt": "2026-12-19T15:29:23.370Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/giscus-comments/README.md",
+        "src/plugins/giscus-comments/garden-plugin.json",
+        "src/plugins/giscus-comments/templates/comments.njk"
+      ],
+      "settings": {
+        "repo": "julyrunt/julyrunt.github.io",
+        "repoId": "R_kgDOSD3Zmw",
+        "category": "Announcements",
+        "categoryId": "DIC_kwDOSD3Zm84DN3KV",
+        "theme": "noborder_dark",
+        "showByDefault": false
+      }
+    },
+    "copy-code-button": {
+      "repo": "oleeskild/garden-plugin-copy-code-button",
+      "installedVersion": "1.0.0",
+      "installedRef": "v1.0.0",
+      "installedAt": "2026-12-20T01:56:41.389Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/copy-code-button/README.md",
+        "src/plugins/copy-code-button/garden-plugin.json",
+        "src/plugins/copy-code-button/styles/copy.scss",
+        "src/plugins/copy-code-button/templates/copy.njk"
+      ]
+    },
+    "banners": {
+      "repo": "oleeskild/garden-plugin-banners",
+      "installedVersion": "1.1.0",
+      "installedRef": "v1.1.0",
+      "installedAt": "2026-12-20T03:06:17.690Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/banners/README.md",
+        "src/plugins/banners/garden-plugin.json",
+        "src/plugins/banners/index.js",
+        "src/plugins/banners/screenshot.png",
+        "src/plugins/banners/styles/banners.css",
+        "src/plugins/banners/templates/banner.njk",
+        "src/plugins/banners/templates/head.njk"
+      ]
+    },
+    "theme-toggle": {
+      "repo": "koltensaccount/garden-plugin-theme-toggle",
+      "installedVersion": "1.6.4",
+      "installedRef": "v1.6.4",
+      "installedAt": "2026-12-20T04:17:35.512Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/theme-toggle/AGENTS.md",
+        "src/plugins/theme-toggle/LICENSE",
+        "src/plugins/theme-toggle/README.md",
+        "src/plugins/theme-toggle/VALIDATION.md",
+        "src/plugins/theme-toggle/assets/callout-references.js",
+        "src/plugins/theme-toggle/assets/color-options.js",
+        "src/plugins/theme-toggle/assets/math-layout.js",
+        "src/plugins/theme-toggle/assets/nav-tools.js",
+        "src/plugins/theme-toggle/assets/theme-toggle.js",
+        "src/plugins/theme-toggle/assets/video-sources.js",
+        "src/plugins/theme-toggle/build/tikz-dom.js",
+        "src/plugins/theme-toggle/build/tikz-entry.js",
+        "src/plugins/theme-toggle/build/tikz-math.js",
+        "src/plugins/theme-toggle/compat/easy-tikz-4.6-callout-save.patch",
+        "src/plugins/theme-toggle/compat/easy-tikz-4.6-endpoint-styles.patch",
+        "src/plugins/theme-toggle/garden-plugin.json",
+        "src/plugins/theme-toggle/index.js",
+        "src/plugins/theme-toggle/lib/EASY-TIKZ-LICENSE.txt",
+        "src/plugins/theme-toggle/lib/NOTO-LICENSE.txt",
+        "src/plugins/theme-toggle/lib/NotoSans-Regular.ttf",
+        "src/plugins/theme-toggle/lib/RESVG-LICENSE.txt",
+        "src/plugins/theme-toggle/lib/THIRD-PARTY-LICENSES.txt",
+        "src/plugins/theme-toggle/lib/THIRD-PARTY.txt",
+        "src/plugins/theme-toggle/lib/adaptive-svg.cjs",
+        "src/plugins/theme-toggle/lib/display-math-layout.cjs",
+        "src/plugins/theme-toggle/lib/easy-tikz-renderer.cjs",
+        "src/plugins/theme-toggle/lib/easy-tikz-renderer.cjs.LEGAL.txt",
+        "src/plugins/theme-toggle/lib/easy-tikz-renderer.data.cjs",
+        "src/plugins/theme-toggle/lib/resvg-wasm.cjs",
+        "src/plugins/theme-toggle/package-lock.json",
+        "src/plugins/theme-toggle/package.json",
+        "src/plugins/theme-toggle/screenshot.png",
+        "src/plugins/theme-toggle/scripts/build-tikz.cjs",
+        "src/plugins/theme-toggle/scripts/check.cjs",
+        "src/plugins/theme-toggle/scripts/install.cjs",
+        "src/plugins/theme-toggle/scripts/verify-tikz-garden.cjs",
+        "src/plugins/theme-toggle/styles/callout-references.css",
+        "src/plugins/theme-toggle/styles/nav-tools.css",
+        "src/plugins/theme-toggle/styles/study-video-math.css",
+        "src/plugins/theme-toggle/styles/theme-toggle.css",
+        "src/plugins/theme-toggle/styles/tikz-graphs.css",
+        "src/plugins/theme-toggle/templates/config.njk",
+        "src/plugins/theme-toggle/templates/head.njk",
+        "src/plugins/theme-toggle/tests/browser.test.cjs",
+        "src/plugins/theme-toggle/tests/callout-colors.test.cjs",
+        "src/plugins/theme-toggle/tests/find-chrome.cjs",
+        "src/plugins/theme-toggle/tests/math-layout.test.cjs",
+        "src/plugins/theme-toggle/tests/study-labels.test.cjs",
+        "src/plugins/theme-toggle/tests/tikz.test.cjs",
+        "src/plugins/theme-toggle/tests/video.test.cjs"
+      ]
+    },
+    "reading-progress": {
+      "repo": "koltensaccount/garden-plugin-reading-progress",
+      "installedVersion": "1.0.2",
+      "installedRef": "v1.0.2",
+      "installedAt": "2026-12-20T04:25:37.356Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/reading-progress/LICENSE",
+        "src/plugins/reading-progress/README.md",
+        "src/plugins/reading-progress/VALIDATION.md",
+        "src/plugins/reading-progress/assets/reading-progress.js",
+        "src/plugins/reading-progress/garden-plugin.json",
+        "src/plugins/reading-progress/package-lock.json",
+        "src/plugins/reading-progress/package.json",
+        "src/plugins/reading-progress/screenshot.png",
+        "src/plugins/reading-progress/scripts/check.cjs",
+        "src/plugins/reading-progress/scripts/install.cjs",
+        "src/plugins/reading-progress/styles/reading-progress.css",
+        "src/plugins/reading-progress/templates/config.njk",
+        "src/plugins/reading-progress/tests/browser.test.cjs",
+        "src/plugins/reading-progress/tests/progress.test.cjs",
+        "src/plugins/reading-progress/tests/upstream-smoke.cjs"
+      ],
+      "settings": {
+        "height": 3,
+        "bottom": false,
+        "showTrack": true,
+        "hideOnShortNotes": true,
+        "showReadingTime": false,
+        "resumeReading": false,
+        "wordsPerMinute": 220
+      }
+    },
+    "share-qr": {
+      "repo": "palol/garden-plugin-share-qr",
+      "installedVersion": "1.0.2",
+      "installedRef": "v1.0.2",
+      "installedAt": "2026-12-20T04:28:14.529Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/share-qr/LICENSE",
+        "src/plugins/share-qr/README.md",
+        "src/plugins/share-qr/build.js",
+        "src/plugins/share-qr/dialog.js",
+        "src/plugins/share-qr/garden-plugin.json",
+        "src/plugins/share-qr/index.js",
+        "src/plugins/share-qr/package-lock.json",
+        "src/plugins/share-qr/package.json",
+        "src/plugins/share-qr/screenshot.png",
+        "src/plugins/share-qr/styles.css",
+        "src/plugins/share-qr/templates/dialog.njk",
+        "src/plugins/share-qr/templates/trigger.njk",
+        "src/plugins/share-qr/test/plugin.test.js",
+        "src/plugins/share-qr/test/ui.test.js",
+        "src/plugins/share-qr/vendor/LICENSE.qrcode-generator",
+        "src/plugins/share-qr/vendor/qrcode-generator.js",
+        "src/plugins/share-qr/vitest.config.js"
+      ]
+    },
+    "image-lightbox": {
+      "repo": "oleeskild/garden-plugin-image-lightbox",
+      "installedVersion": "1.1.0",
+      "installedRef": "v1.1.0",
+      "installedAt": "2026-12-20T04:29:11.617Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/image-lightbox/README.md",
+        "src/plugins/image-lightbox/garden-plugin.json",
+        "src/plugins/image-lightbox/styles/lightbox.scss",
+        "src/plugins/image-lightbox/templates/lightbox.njk"
+      ]
+    },
+    "tag-placement": {
+      "repo": "oleeskild/garden-plugin-tag-placement",
+      "installedVersion": "1.2.0",
+      "installedRef": "v1.2.0",
+      "installedAt": "2026-12-20T09:50:37.589Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/tag-placement/README.md",
+        "src/plugins/tag-placement/garden-plugin.json",
+        "src/plugins/tag-placement/screenshot.png",
+        "src/plugins/tag-placement/templates/bottom-tags.njk",
+        "src/plugins/tag-placement/templates/style.njk"
+      ]
+    },
+    "dg-timestamps": {
+      "settings": {
+        "showCreated": true,
+        "showUpdated": true,
+        "position": "top",
+        "showOnHome": true,
+        "timestampFormat": "MMM dd, yyyy h:mm a",
+        "dateFormat": "MMM dd, yyyy"
+      }
+    }
+  }
+}
