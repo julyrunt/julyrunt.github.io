@@ -1,0 +1,110 @@
+/* Mathematical callout references - compatible with native Obsidian block IDs.
+   The publishing plugin handles resolving links and expanding embeds; these
+   rules affect presentation only and do not modify source content. */
+
+main.content .callout:is(
+  [data-callout="definition" i], [data-callout="theorem" i],
+  [data-callout="proposition" i], [data-callout="lemma" i],
+  [data-callout="corollary" i], [data-callout="remark" i],
+  [data-callout="axiom" i], [data-callout="conjecture" i],
+  [data-callout="notation" i], [data-callout="example" i],
+  [data-callout="exercise" i], [data-callout="question" i],
+  [data-callout="proof" i], [data-callout="answer" i],
+  [data-callout="solution" i]
+)[id] {
+  scroll-margin-top: max(96px, calc(var(--dg-sidebar-top, 75px) + 18px));
+}
+
+/* A targeted environment receives a brief unobtrusive pulse upon navigation,
+   leaving resting appearance indistinguishable from ordinary unreferenced callouts. */
+@keyframes cl-target-pulse {
+  0% {
+    outline: 1.5px solid var(--folio-link, var(--text-accent, #5b7cfa));
+    outline-offset: 3px;
+  }
+  60% {
+    outline: 1.5px solid var(--folio-link, var(--text-accent, #5b7cfa));
+    outline-offset: 3px;
+  }
+  100% {
+    outline: 1.5px solid transparent;
+    outline-offset: 3px;
+  }
+}
+
+main.content .callout:is(
+  [data-callout="definition" i], [data-callout="theorem" i],
+  [data-callout="proposition" i], [data-callout="lemma" i],
+  [data-callout="corollary" i], [data-callout="remark" i],
+  [data-callout="axiom" i], [data-callout="conjecture" i],
+  [data-callout="notation" i], [data-callout="example" i],
+  [data-callout="exercise" i], [data-callout="question" i],
+  [data-callout="proof" i], [data-callout="answer" i],
+  [data-callout="solution" i]
+)[id]:target {
+  animation: cl-target-pulse 1.2s ease-out forwards;
+}
+
+/* For a whole-callout transclusion, present the actual callout directly without
+   outer embed chrome. :has keeps ordinary note/section transclusions unchanged. */
+body :is(main.content, #tooltip-content, .dg-rp-panel) .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) {
+  position: relative;
+  margin-block: 1.25em;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+body :is(main.content, #tooltip-content, .dg-rp-panel) .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) > .markdown-embed {
+  border: 0;
+  border-inline-start: 0;
+  box-shadow: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+}
+
+body :is(main.content, #tooltip-content, .dg-rp-panel) .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) > .markdown-embed > .markdown-embed-title {
+  display: none;
+}
+
+body :is(main.content, #tooltip-content, .dg-rp-panel) .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) > .markdown-embed > .callout {
+  margin-block: 0;
+}
+
+body :is(main.content, #tooltip-content, .dg-rp-panel) .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) > .markdown-embed-link {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main.content .callout:is(
+    [data-callout="definition" i], [data-callout="theorem" i],
+    [data-callout="proposition" i], [data-callout="lemma" i],
+    [data-callout="corollary" i], [data-callout="remark" i],
+    [data-callout="axiom" i], [data-callout="conjecture" i],
+    [data-callout="notation" i], [data-callout="example" i],
+    [data-callout="exercise" i], [data-callout="question" i],
+    [data-callout="proof" i], [data-callout="answer" i],
+    [data-callout="solution" i]
+  )[id]:target {
+    animation: none;
+    outline: 1.5px solid var(--folio-link, var(--text-accent, #5b7cfa));
+    outline-offset: 3px;
+  }
+}

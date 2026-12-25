@@ -14,6 +14,22 @@ function makeNote(filePathStem, data = {}) {
 
 describe("filetreeUtils", () => {
   describe("getFileTree without navigation ordering", () => {
+    it("uses the generated page URL for a note without an explicit permalink", () => {
+      const data = {
+        collections: {
+          note: [
+            {
+              filePathStem: "/notes/about",
+              url: "/notes/about/",
+              data: { title: "About" },
+            },
+          ],
+        },
+      };
+
+      expect(getFileTree(data)["about.md"].permalink).toBe("/notes/about/");
+    });
+
     it("sorts folders before files, then alphabetically", () => {
       const data = {
         collections: {
