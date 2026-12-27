@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home/","title":"Julyrunt's Handbook","tags":["gardenEntry"],"dg-note-properties":{"title":"Julyrunt's Handbook","tags":["gardenEntry"]}}
+{"dg-publish":true,"permalink":"/home/","title":"Julyrunt's Handbook","tags":["gardenEntry"],"dg-note-properties":{"title":"Julyrunt's Handbook","created":"2026-12-19","updated":"2026-12-20","tags":["gardenEntry"]}}
 ---
 
 

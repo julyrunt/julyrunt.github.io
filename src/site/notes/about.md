@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/about/","title":"이 정원 안내","dg-note-properties":{"title":"이 정원 안내"}}
+{"dg-publish":true,"permalink":"/about/","title":"이 정원 안내","dg-note-properties":{"title":"이 정원 안내","created":"2026-12-19","updated":"2026-12-20"}}
 ---
 
 
