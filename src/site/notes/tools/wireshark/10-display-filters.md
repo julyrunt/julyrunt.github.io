@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/wireshark/10-display-filters/","title":"Wireshark에서 특정 TCP 포트 패킷만 표시하기","dg-note-properties":{"title":"Wireshark에서 특정 TCP 포트 패킷만 표시하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/wireshark/10-display-filters/","title":"Wireshark에서 특정 TCP 포트 패킷만 표시하기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"Wireshark에서 특정 TCP 포트 패킷만 표시하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
 ---
 
 

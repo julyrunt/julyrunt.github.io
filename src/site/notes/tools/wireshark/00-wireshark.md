@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/wireshark/00-wireshark/","title":"Wireshark","dg-note-properties":{"title":"Wireshark","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/tools/wireshark/00-wireshark/","title":"Wireshark","created":"2026-12-26","updated":"2026-12-26","dg-note-properties":{"title":"Wireshark","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
 ---
 
 

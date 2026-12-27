@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/20-model-discovery/15-model-file-formats/","title":"로컬 AI 모델의 파일 형식 구분하기","dg-note-properties":{"title":"로컬 AI 모델의 파일 형식 구분하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/20-model-discovery/15-model-file-formats/","title":"로컬 AI 모델의 파일 형식 구분하기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"로컬 AI 모델의 파일 형식 구분하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

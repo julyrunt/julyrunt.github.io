@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/obsidian/30-digital-garden/","title":"Digital Garden으로 Obsidian 노트 발행하기","dg-note-properties":{"title":"Digital Garden으로 Obsidian 노트 발행하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/obsidian/30-digital-garden/","title":"Digital Garden으로 Obsidian 노트 발행하기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"Digital Garden으로 Obsidian 노트 발행하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
 ---
 
 

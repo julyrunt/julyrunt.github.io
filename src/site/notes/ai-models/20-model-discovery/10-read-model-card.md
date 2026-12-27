@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/20-model-discovery/10-read-model-card/","title":"로컬 AI 모델의 이름과 모델 카드 읽기","dg-note-properties":{"title":"로컬 AI 모델의 이름과 모델 카드 읽기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/20-model-discovery/10-read-model-card/","title":"로컬 AI 모델의 이름과 모델 카드 읽기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"로컬 AI 모델의 이름과 모델 카드 읽기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

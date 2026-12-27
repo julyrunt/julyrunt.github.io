@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/10-model-basics/35-language-model-architecture-types/","title":"언어 모델의 대표 아키텍처 구분하기","dg-note-properties":{"title":"언어 모델의 대표 아키텍처 구분하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/10-model-basics/35-language-model-architecture-types/","title":"언어 모델의 대표 아키텍처 구분하기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"언어 모델의 대표 아키텍처 구분하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/lm-studio/70-app-settings/00-app-settings/","title":"LM Studio의 앱·모델·채팅 설정 구분하기","dg-note-properties":{"title":"LM Studio의 앱·모델·채팅 설정 구분하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-26","verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/lm-studio/70-app-settings/00-app-settings/","title":"LM Studio의 앱·모델·채팅 설정 구분하기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"LM Studio의 앱·모델·채팅 설정 구분하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-26","verification_status":"docs-only"}}
 ---
 
 

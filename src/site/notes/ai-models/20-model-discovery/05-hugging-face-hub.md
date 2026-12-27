@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/20-model-discovery/05-hugging-face-hub/","title":"Hugging Face Hub에서 무엇을 찾을 수 있나","dg-note-properties":{"title":"Hugging Face Hub에서 무엇을 찾을 수 있나","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/20-model-discovery/05-hugging-face-hub/","title":"Hugging Face Hub에서 무엇을 찾을 수 있나","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"Hugging Face Hub에서 무엇을 찾을 수 있나","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

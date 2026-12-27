@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/postman/00-postman/","title":"Postman","dg-note-properties":{"title":"Postman","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/tools/postman/00-postman/","title":"Postman","created":"2026-12-26","updated":"2026-12-26","dg-note-properties":{"title":"Postman","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
 ---
 
 

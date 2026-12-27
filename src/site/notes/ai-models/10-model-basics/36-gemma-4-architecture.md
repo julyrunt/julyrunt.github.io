@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/10-model-basics/36-gemma-4-architecture/","title":"Gemma 4는 글과 사진을 어떻게 처리하나","dg-note-properties":{"title":"Gemma 4는 글과 사진을 어떻게 처리하나","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/10-model-basics/36-gemma-4-architecture/","title":"Gemma 4는 글과 사진을 어떻게 처리하나","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"Gemma 4는 글과 사진을 어떻게 처리하나","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

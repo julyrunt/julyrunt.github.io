@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/lm-studio/40-library/00-library/","title":"LM Studio Library에서 내려받은 모델 확인하기","dg-note-properties":{"title":"LM Studio Library에서 내려받은 모델 확인하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","tool_version":"0.4.32","last_tested":"2026-12-27","verification_status":"tested"}}
+{"dg-publish":true,"permalink":"/tools/lm-studio/40-library/00-library/","title":"LM Studio Library에서 내려받은 모델 확인하기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"LM Studio Library에서 내려받은 모델 확인하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","tool_version":"0.4.32","last_tested":"2026-12-27","verification_status":"tested"}}
 ---
 
 

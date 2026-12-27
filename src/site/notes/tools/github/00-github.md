@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/github/00-github/","title":"GitHub","dg-note-properties":{"title":"GitHub","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/tools/github/00-github/","title":"GitHub","created":"2026-12-26","updated":"2026-12-26","dg-note-properties":{"title":"GitHub","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
 ---
 
 

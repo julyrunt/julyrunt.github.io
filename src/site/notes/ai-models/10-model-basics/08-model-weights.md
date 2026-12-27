@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/10-model-basics/08-model-weights/","title":"AI 모델의 가중치 이해하기","dg-note-properties":{"title":"AI 모델의 가중치 이해하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/10-model-basics/08-model-weights/","title":"AI 모델의 가중치 이해하기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"AI 모델의 가중치 이해하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

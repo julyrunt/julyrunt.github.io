@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/postman/10-environments-and-variables/","title":"Postman에서 환경 변수로 API 기본 주소 관리하기","dg-note-properties":{"title":"Postman에서 환경 변수로 API 기본 주소 관리하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/postman/10-environments-and-variables/","title":"Postman에서 환경 변수로 API 기본 주소 관리하기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"Postman에서 환경 변수로 API 기본 주소 관리하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
 ---
 
 

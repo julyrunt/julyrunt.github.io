@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/obsidian/15-note-dates/","title":"Obsidian 노트의 생성일과 수정일 기록하기","dg-note-properties":{"title":"Obsidian 노트의 생성일과 수정일 기록하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/obsidian/15-note-dates/","title":"Obsidian 노트의 생성일과 수정일 기록하기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"Obsidian 노트의 생성일과 수정일 기록하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
 ---
 
 

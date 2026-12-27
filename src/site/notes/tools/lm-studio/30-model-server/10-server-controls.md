@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/lm-studio/30-model-server/10-server-controls/","title":"LM Studio Model Server 상단 조작 항목","dg-note-properties":{"title":"LM Studio Model Server 상단 조작 항목","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","tool_version":"0.4.32","last_tested":"2026-12-27","verification_status":"tested"}}
+{"dg-publish":true,"permalink":"/tools/lm-studio/30-model-server/10-server-controls/","title":"LM Studio Model Server 상단 조작 항목","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"LM Studio Model Server 상단 조작 항목","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","tool_version":"0.4.32","last_tested":"2026-12-27","verification_status":"tested"}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/lm-studio/00-overview/10-menus/","title":"LM Studio의 주요 메뉴와 화면 찾기","dg-note-properties":{"title":"LM Studio의 주요 메뉴와 화면 찾기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","tool_version":"0.4.32","last_tested":"2026-12-27","verification_status":"tested"}}
+{"dg-publish":true,"permalink":"/tools/lm-studio/00-overview/10-menus/","title":"LM Studio의 주요 메뉴와 화면 찾기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"LM Studio의 주요 메뉴와 화면 찾기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","tool_version":"0.4.32","last_tested":"2026-12-27","verification_status":"tested"}}
 ---
 
 

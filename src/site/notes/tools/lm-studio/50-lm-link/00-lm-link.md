@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/lm-studio/50-lm-link/00-lm-link/","title":"LM Studio의 LM Link가 하는 일","dg-note-properties":{"title":"LM Studio의 LM Link가 하는 일","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/lm-studio/50-lm-link/00-lm-link/","title":"LM Studio의 LM Link가 하는 일","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"LM Studio의 LM Link가 하는 일","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","verification_status":"docs-only"}}
 ---
 
 

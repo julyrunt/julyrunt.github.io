@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/intellij-idea/10-run-configurations/","title":"IntelliJ IDEA에서 Java 앱 실행 구성 만들기","dg-note-properties":{"title":"IntelliJ IDEA에서 Java 앱 실행 구성 만들기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/intellij-idea/10-run-configurations/","title":"IntelliJ IDEA에서 Java 앱 실행 구성 만들기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"IntelliJ IDEA에서 Java 앱 실행 구성 만들기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
 ---
 
 

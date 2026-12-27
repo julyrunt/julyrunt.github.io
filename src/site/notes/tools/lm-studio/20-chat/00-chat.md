@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/lm-studio/20-chat/00-chat/","title":"LM Studio에서 로컬 모델을 불러와 채팅하기","dg-note-properties":{"title":"LM Studio에서 로컬 모델을 불러와 채팅하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-26","verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/lm-studio/20-chat/00-chat/","title":"LM Studio에서 로컬 모델을 불러와 채팅하기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"LM Studio에서 로컬 모델을 불러와 채팅하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-26","verification_status":"docs-only"}}
 ---
 
 

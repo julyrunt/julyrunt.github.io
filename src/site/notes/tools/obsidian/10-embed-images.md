@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/obsidian/10-embed-images/","title":"Obsidian 노트에 이미지 첨부하기","dg-note-properties":{"title":"Obsidian 노트에 이미지 첨부하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/obsidian/10-embed-images/","title":"Obsidian 노트에 이미지 첨부하기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"Obsidian 노트에 이미지 첨부하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
 ---
 
 

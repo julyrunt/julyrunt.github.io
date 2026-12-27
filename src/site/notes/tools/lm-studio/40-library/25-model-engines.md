@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/lm-studio/40-library/25-model-engines/","title":"LM Studio에서 모델 실행 엔진 이해하기","dg-note-properties":{"title":"LM Studio에서 모델 실행 엔진 이해하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","tool_version":"0.4.32","verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/lm-studio/40-library/25-model-engines/","title":"LM Studio에서 모델 실행 엔진 이해하기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"LM Studio에서 모델 실행 엔진 이해하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-27","tool_version":"0.4.32","verification_status":"docs-only"}}
 ---
 
 

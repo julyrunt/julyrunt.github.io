@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/github/10-image-storage-and-pages-limits/","title":"이미지가 Git 저장소와 GitHub Pages 용량에 미치는 영향","dg-note-properties":{"title":"이미지가 Git 저장소와 GitHub Pages 용량에 미치는 영향","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/tools/github/10-image-storage-and-pages-limits/","title":"이미지가 Git 저장소와 GitHub Pages 용량에 미치는 영향","created":"2026-12-26","updated":"2026-12-26","dg-note-properties":{"title":"이미지가 Git 저장소와 GitHub Pages 용량에 미치는 영향","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
 ---
 
 

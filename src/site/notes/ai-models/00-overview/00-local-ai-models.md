@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/00-overview/00-local-ai-models/","title":"로컬 AI 모델","dg-note-properties":{"title":"로컬 AI 모델","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/00-overview/00-local-ai-models/","title":"로컬 AI 모델","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"로컬 AI 모델","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

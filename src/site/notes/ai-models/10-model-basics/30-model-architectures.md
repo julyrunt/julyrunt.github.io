@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/10-model-basics/30-model-architectures/","title":"로컬 AI 모델의 아키텍처 이름 읽기","dg-note-properties":{"title":"로컬 AI 모델의 아키텍처 이름 읽기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/10-model-basics/30-model-architectures/","title":"로컬 AI 모델의 아키텍처 이름 읽기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"로컬 AI 모델의 아키텍처 이름 읽기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

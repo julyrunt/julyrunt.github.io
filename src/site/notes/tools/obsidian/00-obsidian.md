@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/obsidian/00-obsidian/","title":"Obsidian","dg-note-properties":{"title":"Obsidian","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/tools/obsidian/00-obsidian/","title":"Obsidian","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"Obsidian","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

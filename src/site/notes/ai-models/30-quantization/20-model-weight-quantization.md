@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/30-quantization/20-model-weight-quantization/","title":"로컬 AI 모델의 가중치 양자화 이해하기","dg-note-properties":{"title":"로컬 AI 모델의 가중치 양자화 이해하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/30-quantization/20-model-weight-quantization/","title":"로컬 AI 모델의 가중치 양자화 이해하기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"로컬 AI 모델의 가중치 양자화 이해하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

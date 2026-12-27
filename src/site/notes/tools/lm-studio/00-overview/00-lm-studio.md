@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/lm-studio/00-overview/00-lm-studio/","title":"LM Studio","dg-note-properties":{"title":"LM Studio","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/tools/lm-studio/00-overview/00-lm-studio/","title":"LM Studio","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"LM Studio","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/30-quantization/26-compare-quantized-model-files/","title":"같은 모델의 양자화 파일 비교하기","dg-note-properties":{"title":"같은 모델의 양자화 파일 비교하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/30-quantization/26-compare-quantized-model-files/","title":"같은 모델의 양자화 파일 비교하기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"같은 모델의 양자화 파일 비교하기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

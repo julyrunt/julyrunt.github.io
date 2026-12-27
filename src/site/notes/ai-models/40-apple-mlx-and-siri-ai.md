@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/40-apple-mlx-and-siri-ai/","title":"Apple의 MLX와 Siri AI는 어떻게 다른가","dg-note-properties":{"title":"Apple의 MLX와 Siri AI는 어떻게 다른가","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/40-apple-mlx-and-siri-ai/","title":"Apple의 MLX와 Siri AI는 어떻게 다른가","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"Apple의 MLX와 Siri AI는 어떻게 다른가","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 

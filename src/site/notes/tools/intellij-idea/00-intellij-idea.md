@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/intellij-idea/00-intellij-idea/","title":"IntelliJ IDEA","dg-note-properties":{"title":"IntelliJ IDEA","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/tools/intellij-idea/00-intellij-idea/","title":"IntelliJ IDEA","created":"2026-12-26","updated":"2026-12-26","dg-note-properties":{"title":"IntelliJ IDEA","created":"2026-12-26","updated":"2026-12-26","comments":true,"tags":null}}
 ---
 
 

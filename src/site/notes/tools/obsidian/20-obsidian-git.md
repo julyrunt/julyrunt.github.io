@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/obsidian/20-obsidian-git/","title":"Obsidian Git으로 원격 저장소와 동기화하기","dg-note-properties":{"title":"Obsidian Git으로 원격 저장소와 동기화하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/obsidian/20-obsidian-git/","title":"Obsidian Git으로 원격 저장소와 동기화하기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"Obsidian Git으로 원격 저장소와 동기화하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"verification_status":"docs-only"}}
 ---
 
 

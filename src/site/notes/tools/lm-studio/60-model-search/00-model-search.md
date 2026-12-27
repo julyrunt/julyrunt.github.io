@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tools/lm-studio/60-model-search/00-model-search/","title":"LM Studio의 Model Search에서 모델 찾고 비교하기","dg-note-properties":{"title":"LM Studio의 Model Search에서 모델 찾고 비교하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-26","verification_status":"docs-only"}}
+{"dg-publish":true,"permalink":"/tools/lm-studio/60-model-search/00-model-search/","title":"LM Studio의 Model Search에서 모델 찾고 비교하기","created":"2026-12-26","updated":"2026-12-27","dg-note-properties":{"title":"LM Studio의 Model Search에서 모델 찾고 비교하기","created":"2026-12-26","updated":"2026-12-27","comments":true,"tags":null,"docs_checked_on":"2026-12-26","verification_status":"docs-only"}}
 ---
 
 

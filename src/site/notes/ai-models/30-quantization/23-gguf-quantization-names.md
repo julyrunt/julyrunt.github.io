@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-models/30-quantization/23-gguf-quantization-names/","title":"GGUF 양자화 이름 읽기","dg-note-properties":{"title":"GGUF 양자화 이름 읽기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
+{"dg-publish":true,"permalink":"/ai-models/30-quantization/23-gguf-quantization-names/","title":"GGUF 양자화 이름 읽기","created":"2026-12-27","updated":"2026-12-27","dg-note-properties":{"title":"GGUF 양자화 이름 읽기","created":"2026-12-27","updated":"2026-12-27","comments":true,"tags":null}}
 ---
 
 
